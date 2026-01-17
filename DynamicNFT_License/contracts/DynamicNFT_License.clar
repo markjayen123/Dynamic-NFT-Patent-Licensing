@@ -564,7 +564,6 @@
         (ok true)
     )
 )
-
 ;; Update patent metadata URI
 (define-public (update-metadata (patent-id uint) (new-uri (string-ascii 256)))
     (let
