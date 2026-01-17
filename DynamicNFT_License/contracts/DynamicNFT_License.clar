@@ -458,7 +458,6 @@
         (ok true)
     )
 )
-
 ;; Renew an existing license
 (define-public (renew-license (license-id uint) (additional-duration uint))
     (let
