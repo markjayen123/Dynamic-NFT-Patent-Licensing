@@ -45,7 +45,6 @@
 (define-constant territory-asia u4)
 
 ;; Data Maps
-
 ;; Patent metadata structure
 (define-map patents
     { patent-id: uint }
