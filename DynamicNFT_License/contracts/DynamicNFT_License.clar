@@ -38,7 +38,6 @@
 (define-constant license-exclusive u1)
 (define-constant license-non-exclusive u2)
 (define-constant license-sublicensable u3)
-
 ;; Territory Codes (simplified)
 (define-constant territory-global u1)
 (define-constant territory-us u2)
