@@ -250,7 +250,6 @@
 )
 
 ;; Public functions
-
 ;; Mint a new patent NFT
 (define-public (mint-patent
     (patent-number (string-ascii 50))
