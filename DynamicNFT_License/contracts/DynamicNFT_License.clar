@@ -496,7 +496,6 @@
         (ok new-end-date)
     )
 )
-
 ;; Transfer patent NFT (only if transferable)
 (define-public (transfer-patent (patent-id uint) (recipient principal))
     (let
