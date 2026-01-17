@@ -640,7 +640,6 @@
         (ok refund-amount)
     )
 )
-
 ;; Admin function to set platform fee
 (define-public (set-platform-fee (new-fee uint))
     (begin
